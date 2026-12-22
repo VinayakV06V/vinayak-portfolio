@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Vinayak Varshney</title>
+<meta name="claude:search" content="Personal portfolio website of Vinayak Varshney, a developer of AI agents, computer vision models and web apps in Jaipur. Visitors swing and flip a hanging ID badge, a detection-box cursor follows the pointer and frames what it finds, and they can browse a carousel of projects, and find contact links. Off-white paper, cobalt blue, large serif and handwritten type. Also: resume site, developer portfolio, ID card portfolio.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Vinayak Varshney builds AI agents, trains computer vision models and ships full-stack web apps.">
+<meta name="theme-color" content="#f0efeb">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='5' y='2' width='22' height='28' rx='4' fill='%231238b8'/%3E%3Cpath d='M12 6h8M11 13l5 11 5-11' fill='none' stroke='white' stroke-width='2.6' stroke-linecap='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;1,6..72,300;1,6..72,400&family=Schibsted+Grotesk:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to projects</a>
+<div class="intro" aria-hidden="true"><span>Vinayak</span></div>
+
+<header>
+  <a class="logo" href="#top">Vinayak Varshney</a>
+  <nav aria-label="Main"><a href="#about">About</a><a href="#work">Work</a><a href="#stack">Stack</a><a href="#contact">Contact</a></nav>
+</header>
+
+<main id="top">
+<section class="hero" id="hero">
+  <svg class="branch" viewBox="0 0 600 500" aria-hidden="true"><use href="#twig"/></svg>
+  <div class="hello">
+    <h1>Hello, <span class="sign">I<b>’</b>m Vinayak,</span> <em>an AI, ML, vision and web developer.</em></h1>
+    <p>I build AI agents, train computer vision models and ship full-stack web apps. I study at Manipal University Jaipur.</p>
+    <div class="acts"><a class="pill" href="#work">See my work <i aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M10 4v12M5 11l5 5 5-5"/></svg></i></a><a class="txt" href="#contact">Get in touch</a></div>
+  </div>
+  <div class="hang"><div class="slot" data-slot="hero"></div><button id="flip" type="button">Drag the badge, or flip it</button></div>
+</section>
+
+<section class="about" id="about">
+  <div class="slot" data-slot="about"></div>
+  <div class="facts">
+    <h2>Identity <em>check</em></h2>
+    <dl>
+      <div><dt>Name</dt><dd>Vinayak Varshney</dd></div>
+      <div><dt>Location</dt><dd>Jaipur, India</dd></div>
+      <div><dt>Education</dt><dd>Manipal University Jaipur</dd><dd class="sub">2025 to present, CGPA 9.39</dd></div>
+      <div><dt>Focus</dt><dd>AI, machine learning, computer vision, web development</dd></div>
+    </dl>
+    <p class="now">Right now I’m building <a href="https://github.com/VinayakV06V/AgentZero" target="_blank" rel="noopener">AgentZero</a>, a text-to-SQL agent designed to learn from its own mistakes. <em>Next up: turning its failed queries into lessons it can reuse.</em></p>
+  </div>
+</section>
+
+<section class="work" id="work">
+  <div class="head"><h2>Selected <em>work</em></h2>
+    <div class="ctl"><button id="prev" type="button" aria-label="Previous project"><svg viewBox="0 0 20 20"><path d="M16 10H4M9 5l-5 5 5 5"/></svg></button><span id="count" aria-live="polite">1 of 7</span><button id="next" type="button" aria-label="Next project"><svg viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5"/></svg></button></div>
+  </div>
+  <div class="rail" id="rail" tabindex="0" aria-label="Projects">
+
+    <article class="card cobalt">
+      <div><h3>AgentZero</h3><small>Text-to-SQL agent</small>
+      <p class="line">An agent that keeps notes <em>on its own mistakes.</em></p>
+      <p>It writes SQL, grades itself against the right answer, and is being taught to turn each failure into a rule. Before any learning it scores 42 of 60 with a 7B model running locally.</p>
+      <span class="tags">Python, SQLite, Ollama</span><a class="go" href="https://github.com/VinayakV06V/AgentZero" target="_blank" rel="noopener">View project</a></div>
+      <figure><div class="bars" id="bars"></div><figcaption>Correct answers out of 6, per test database</figcaption></figure>
+    </article>
+
+    <article class="card stone">
+      <div><h3>LegaDoc</h3><small>Team project</small>
+      <p class="line">Case files, from first report <em>to the courtroom.</em></p>
+      <p>Case management for police, forensic, medical and judicial bodies. I built the OCR and AI parsing pipeline that reads FIR documents.</p>
+      <span class="tags">Python, OpenCV, PaddleOCR</span><span class="two"><a class="go" href="https://github.com/Swayam-Kumaarr/LegaDoc" target="_blank" rel="noopener">View project</a><a class="txt" href="https://github.com/Swayam-Kumaarr/LegaDoc/pull/17" target="_blank" rel="noopener">My pull request</a></span></div>
+      <figure><svg viewBox="0 0 360 360" aria-hidden="true"><path fill="#cfc6b4" d="M92 34h206v300H92z"/><path fill="#fffdf8" d="M74 22h206v300H74z"/><path fill="#1b1a17" d="M98 48h86v10H98z"/><g fill="#cbc4b6"><path d="M98 76h158v6H98zM98 94h60v6H98zM98 166h158v6H98zM98 184h120v6H98zM98 254h158v6H98zM98 272h96v6H98z"/></g><path fill="#1b1a17" d="M166 90h90v14h-90zM98 202h112v14H98z"/><g fill="none" stroke="#1238b8" stroke-width="3"><path d="M90 116h174v38H90zM90 226h134v20H90z"/></g><path fill="#8f8674" d="M98 126h110v6H98zM98 138h150v6H98zM98 233h112v6H98z"/><path fill="#1238b8" d="M224 226h44v20h-44zM264 116h48v20h-48z"/><g fill="#fff" font-size="12" font-family="Schibsted Grotesk,sans-serif"><text x="233" y="240">date</text><text x="271" y="130">name</text></g></svg></figure>
+    </article>
+
+    <article class="card mint">
+      <div><h3>Digit Detector</h3><small>Object detection</small>
+      <p class="line">Finds the number, <em>then reads it.</em></p>
+      <p>A five-stage CNN that predicts boxes, objectness and digit class on a 14 × 14 grid. Built from scratch with no pre-trained backbone.</p>
+      <span class="tags">TensorFlow, OpenCV</span><a class="go" href="https://github.com/VinayakV06V/Object_Detection_Using_Tensorflow" target="_blank" rel="noopener">View project</a></div>
+      <figure><svg viewBox="0 0 360 360" aria-hidden="true"><path stroke="#a9cdb8" fill="none" d="M20 0v360M60 0v360M100 0v360M140 0v360M180 0v360M220 0v360M260 0v360M300 0v360M340 0v360M0 20h360M0 60h360M0 100h360M0 140h360M0 180h360M0 220h360M0 260h360M0 300h360M0 340h360"/><g font-family="Newsreader,serif" fill="#143524" font-size="210"><text x="28" y="196" transform="rotate(-7 80 130)">7</text><text x="196" y="184" font-style="italic">3</text><text x="112" y="344" transform="rotate(5 160 280)">4</text></g><g fill="none" stroke="#1238b8" stroke-width="3"><path d="M24 40h112v164H24zM188 38h122v156H188zM104 208h122v142H104z"/></g><path fill="#1238b8" d="M24 18h26v22H24zM188 16h26v22h-26zM104 186h26v22h-26z"/><g fill="#fff" font-size="15" font-family="Schibsted Grotesk,sans-serif"><text x="33" y="34">7</text><text x="197" y="32">3</text><text x="112" y="202">4</text></g></svg></figure>
+    </article>
+
+    <article class="card peach">
+      <div><h3>Landmark Detection</h3><small>Classification and localisation</small>
+      <p class="line">What is it, and where? <em>One network answers both.</em></p>
+      <p>A custom CNN with two outputs, one for the landmark’s class and one for its bounding box. Exported to TFLite.</p>
+      <span class="tags">TensorFlow, Keras, OpenCV</span><a class="go" href="https://github.com/VinayakV06V/Landmark-Detection-TensorFlow" target="_blank" rel="noopener">View project</a></div>
+      <figure><svg viewBox="0 0 360 360" aria-hidden="true"><circle cx="262" cy="96" r="44" fill="#fbe3cf"/><path fill="#e9b48f" d="M0 290q90-50 180-20t180-10v100H0z"/><path fill="#b4552f" d="M84 318V120h14v-20h164v20h14v198h-62v-96a34 40 0 0 0-68 0v96z"/><path fill="#8f3e20" d="M230 318V100h32v20h14v198z"/><path fill="#d98a61" d="M76 142h208v10H76zM92 96h176v8H92z"/><path fill="#5f2713" d="M106 172h22v40a11 13 0 0 0-22 0zM232 172h22v40a11 13 0 0 0-22 0z"/><path fill="none" stroke="#1238b8" stroke-width="3" d="M62 78h236v250H62z"/><path fill="#1238b8" d="M62 54h78v24H62z"/><text x="70" y="71" fill="#fff" font-size="14" font-family="Schibsted Grotesk,sans-serif">landmark</text></svg></figure>
+    </article>
+
+    <article class="card sky">
+      <div><h3>Taskly</h3><small>Tasks and habits</small>
+      <p class="line">Tasks, streaks and deadlines <em>in one place.</em></p>
+      <p>Recurring tasks, a Kanban board, habit streaks, analytics and alarms, with accounts or a guest mode.</p>
+      <span class="tags">React, TypeScript, Express</span><a class="go" href="https://github.com/VinayakV06V/Taskly" target="_blank" rel="noopener">View project</a></div>
+      <figure class="shot"><img src="assets/taskly.jpg" alt="Taskly dashboard with tasks, a clock and a calendar" width="1100" height="688" loading="lazy"></figure>
+    </article>
+
+    <article class="card butter">
+      <div><h3>Pet Breed Classifier</h3><small>Image classification</small>
+      <p class="line">Thirty-seven breeds, <em>one good guess.</em></p>
+      <p>A CNN trained on the Oxford-IIIT Pet dataset that looks at a photo of a cat or dog and returns its five most likely breeds.</p>
+      <span class="tags">TensorFlow, Keras, scikit-learn</span><a class="go" href="https://github.com/VinayakV06V/Classification-of-Pets-Face" target="_blank" rel="noopener">View project</a></div>
+      <figure><svg viewBox="0 0 360 360" aria-hidden="true"><path fill="#c98a1b" d="M40 360V170l-6-76 60 44q38-12 76 0l58-44-6 76v190z"/><path fill="#a66d0e" d="M170 138l58-44-6 76v190h-52q36-110 0-222z"/><path fill="#f6d9a0" d="M50 118l34 26-30 22zM212 118l-34 26 30 22z"/><g fill="#2b1c02"><ellipse cx="98" cy="208" rx="11" ry="15"/><ellipse cx="164" cy="208" rx="11" ry="15"/><path d="M120 242h22l-11 13z"/></g><path fill="none" stroke="#2b1c02" stroke-width="4" stroke-linecap="round" d="M131 255v10q-10 14-24 6M131 265q10 14 24 6"/><path fill="#fff7e2" d="M222 360V252q-34 6-34-40 0-34 40-38 34-22 72 0 42 4 42 38 0 46-34 40v108z"/><path fill="#e6d3a6" d="M222 252q-34 6-34-40 0-34 40-38-12 40-6 78zM308 252q34 6 34-40 0-34-42-38 14 40 8 78z"/><g fill="#2b1c02"><circle cx="246" cy="222" r="9"/><circle cx="286" cy="222" r="9"/><ellipse cx="266" cy="252" rx="15" ry="11"/></g><path fill="none" stroke="#2b1c02" stroke-width="4" stroke-linecap="round" d="M266 262v12q-10 12-22 6M266 274q10 12 22 6"/></svg></figure>
+    </article>
+
+    <article class="card wine">
+      <div><h3>Velvet &amp; Stone</h3><small>Hotel management platform</small>
+      <p class="line">Run the hotel from <em>inside the building.</em></p>
+      <p>An interactive 3D estate with a working operations desk behind it: suites, reservations, housekeeping tasks and staff sign-in.</p>
+      <span class="tags">React, Three.js, Express</span><a class="go" href="https://github.com/VinayakV06V/Velvet-Stone" target="_blank" rel="noopener">View project</a></div>
+      <figure><svg viewBox="0 0 360 360" aria-hidden="true"><circle cx="286" cy="66" r="24" fill="#f3d9c4"/><path fill="#2a0710" d="M60 90h150v220H60z"/><path fill="#3a0c19" d="M210 90l90 34v186h-90z"/><path fill="#7d2038" d="M52 80h162l94 36v10l-94-34H52z"/><g id="win"></g><path fill="#8d1f3d" d="M112 252h46v58h-46z"/><path fill="#1c040a" d="M0 310h360v50H0z"/><path fill="#ffcf8a" opacity=".35" d="M78 320h20v24H78zM118 320h34v30h-34zM172 320h20v18h-20z"/></svg></figure>
+    </article>
+  </div>
+</section>
+
+<section class="how">
+  <h2>How I <em>work</em></h2>
+  <ol>
+    <li><h3>Measure <em>first</em></h3><p>AgentZero got a grader, a test set and a baseline score before it got any clever features.</p></li>
+    <li><h3>Build <em>from scratch</em></h3><p>My detectors are custom networks, layer by layer, so I know what every output means.</p></li>
+    <li><h3>Study <em>the failures</em></h3><p>Of the 18 questions AgentZero missed, 16 returned wrong rows and 2 broke as SQL. That says what to fix.</p></li>
+    <li><h3>Ship <em>the whole thing</em></h3><p>Interface, API, sign-in and storage. Taskly and Velvet &amp; Stone both run end to end.</p></li>
+  </ol>
+</section>
+
+<section class="stack" id="stack">
+  <div class="tools"><h2>What I <em>work with</em></h2>
+    <dl>
+      <div><dt>AI and vision</dt><dd>Python, TensorFlow, scikit-learn, OpenCV</dd></div>
+      <div><dt>Web</dt><dd>TypeScript, JavaScript, React, Next.js, Three.js, Tailwind CSS, Vite</dd></div>
+      <div><dt>Backend and tools</dt><dd>Node.js, Express, SQLite, Git</dd></div>
+      <div><dt>Problem solving</dt><dd>C++</dd></div>
+    </dl>
+  </div>
+  <div class="leet">
+    <p class="big"><b>171</b> LeetCode problems solved</p>
+    <div class="split" aria-hidden="true"><i style="flex:69"></i><i style="flex:94"></i><i style="flex:8"></i></div>
+    <ul><li><b>69</b> easy</li><li><b>94</b> medium</li><li><b>8</b> hard</li></ul>
+    <p>236 active days, an 86-day best streak and the 200 Days Badge for 2026. <a href="https://leetcode.com/u/Vinayak_Varshney/" target="_blank" rel="noopener">See my LeetCode</a></p>
+    <small>As of 22 December 2026</small>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <svg class="branch" viewBox="0 0 600 500" aria-hidden="true"><use href="#twig"/></svg>
+  <div class="slot" data-slot="contact"></div>
+  <h2>Let’s build something <em>intelligent.</em></h2>
+  <p>Have a project, an internship or an idea to talk through? Write to me.</p>
+  <div class="acts"><a class="pill" href="mailto:vinayakvarshney06@gmail.com">vinayakvarshney06@gmail.com <i aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M4 10h12M11 5l5 5-5 5"/></svg></i></a><button class="txt" id="copy" type="button">Copy email</button></div>
+</section>
+</main>
+
+<footer><span>Vinayak Varshney, Jaipur</span><nav aria-label="Profiles"><a href="https://github.com/VinayakV06V" target="_blank" rel="noopener">GitHub</a><a href="https://www.linkedin.com/in/vinayak-varshney-69b75b378/" target="_blank" rel="noopener">LinkedIn</a><a href="https://leetcode.com/u/Vinayak_Varshney/" target="_blank" rel="noopener">LeetCode</a></nav></footer>
+
+<div class="stage" id="stage">
+  <svg id="strap" width="1" height="1" aria-hidden="true"><path class="s1"/><path class="s2"/></svg>
+  <div class="badge" id="badge">
+    <div class="face front">
+      <span class="hole"></span>
+      <div class="top"><b>Vinayak</b><span>2026</span></div>
+      <div class="photo"><img src="assets/photo.jpg" alt="Portrait of Vinayak Varshney" width="460" height="460" draggable="false"><span class="box"><i>Vinayak</i></span></div>
+      <div class="who"><div><strong>Vinayak Varshney</strong><span>AI, ML, vision and web developer</span><span>Jaipur, India</span></div><svg class="qr" viewBox="0 0 33 33" role="img" aria-label="QR code for Vinayak on LinkedIn" shape-rendering="crispEdges"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM12 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM21 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM29 0h1v1h-1zM30 0h1v1h-1zM31 0h1v1h-1zM32 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM15 1h1v1h-1zM16 1h1v1h-1zM18 1h1v1h-1zM21 1h1v1h-1zM23 1h1v1h-1zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM14 2h1v1h-1zM15 2h1v1h-1zM17 2h1v1h-1zM19 2h1v1h-1zM20 2h1v1h-1zM23 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM29 2h1v1h-1zM30 2h1v1h-1zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM13 3h1v1h-1zM15 3h1v1h-1zM20 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM12 4h1v1h-1zM16 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM17 5h1v1h-1zM19 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM9 7h1v1h-1zM14 7h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM0 8h1v1h-1zM3 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM21 8h1v1h-1zM24 8h1v1h-1zM25 8h1v1h-1zM27 8h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM16 9h1v1h-1zM21 9h1v1h-1zM24 9h1v1h-1zM25 9h1v1h-1zM26 9h1v1h-1zM27 9h1v1h-1zM31 9h1v1h-1zM32 9h1v1h-1zM1 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM25 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM32 10h1v1h-1zM0 11h1v1h-1zM2 11h1v1h-1zM4 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM21 11h1v1h-1zM23 11h1v1h-1zM24 11h1v1h-1zM25 11h1v1h-1zM28 11h1v1h-1zM29 11h1v1h-1zM32 11h1v1h-1zM0 12h1v1h-1zM3 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM15 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM25 12h1v1h-1zM26 12h1v1h-1zM27 12h1v1h-1zM29 12h1v1h-1zM2 13h1v1h-1zM3 13h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM28 13h1v1h-1zM29 13h1v1h-1zM31 13h1v1h-1zM32 13h1v1h-1zM3 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM30 14h1v1h-1zM31 14h1v1h-1zM0 15h1v1h-1zM1 15h1v1h-1zM3 15h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM10 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM21 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM26 15h1v1h-1zM27 15h1v1h-1zM31 15h1v1h-1zM1 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM8 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM13 16h1v1h-1zM17 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM22 16h1v1h-1zM24 16h1v1h-1zM26 16h1v1h-1zM28 16h1v1h-1zM31 16h1v1h-1zM1 17h1v1h-1zM2 17h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM17 17h1v1h-1zM23 17h1v1h-1zM27 17h1v1h-1zM29 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM3 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM11 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM16 18h1v1h-1zM17 18h1v1h-1zM22 18h1v1h-1zM26 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM32 18h1v1h-1zM0 19h1v1h-1zM2 19h1v1h-1zM7 19h1v1h-1zM11 19h1v1h-1zM14 19h1v1h-1zM17 19h1v1h-1zM18 19h1v1h-1zM21 19h1v1h-1zM24 19h1v1h-1zM25 19h1v1h-1zM26 19h1v1h-1zM27 19h1v1h-1zM31 19h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM7 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM21 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM2 21h1v1h-1zM7 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM16 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM31 21h1v1h-1zM32 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM15 22h1v1h-1zM19 22h1v1h-1zM21 22h1v1h-1zM24 22h1v1h-1zM26 22h1v1h-1zM28 22h1v1h-1zM29 22h1v1h-1zM32 22h1v1h-1zM1 23h1v1h-1zM2 23h1v1h-1zM7 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM24 23h1v1h-1zM0 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM14 24h1v1h-1zM15 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM18 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM31 24h1v1h-1zM32 24h1v1h-1zM8 25h1v1h-1zM11 25h1v1h-1zM19 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM32 25h1v1h-1zM0 26h1v1h-1zM1 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM13 26h1v1h-1zM14 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM30 26h1v1h-1zM31 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM19 27h1v1h-1zM20 27h1v1h-1zM21 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM31 27h1v1h-1zM32 27h1v1h-1zM0 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM11 28h1v1h-1zM12 28h1v1h-1zM13 28h1v1h-1zM14 28h1v1h-1zM15 28h1v1h-1zM16 28h1v1h-1zM19 28h1v1h-1zM21 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM29 28h1v1h-1zM0 29h1v1h-1zM2 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM6 29h1v1h-1zM8 29h1v1h-1zM9 29h1v1h-1zM10 29h1v1h-1zM13 29h1v1h-1zM15 29h1v1h-1zM17 29h1v1h-1zM20 29h1v1h-1zM21 29h1v1h-1zM22 29h1v1h-1zM23 29h1v1h-1zM24 29h1v1h-1zM26 29h1v1h-1zM28 29h1v1h-1zM29 29h1v1h-1zM30 29h1v1h-1zM0 30h1v1h-1zM2 30h1v1h-1zM3 30h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM9 30h1v1h-1zM10 30h1v1h-1zM11 30h1v1h-1zM12 30h1v1h-1zM17 30h1v1h-1zM23 30h1v1h-1zM24 30h1v1h-1zM25 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM0 31h1v1h-1zM6 31h1v1h-1zM9 31h1v1h-1zM10 31h1v1h-1zM13 31h1v1h-1zM15 31h1v1h-1zM16 31h1v1h-1zM17 31h1v1h-1zM18 31h1v1h-1zM19 31h1v1h-1zM20 31h1v1h-1zM21 31h1v1h-1zM23 31h1v1h-1zM24 31h1v1h-1zM26 31h1v1h-1zM0 32h1v1h-1zM1 32h1v1h-1zM2 32h1v1h-1zM3 32h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM8 32h1v1h-1zM11 32h1v1h-1zM14 32h1v1h-1zM16 32h1v1h-1zM21 32h1v1h-1zM24 32h1v1h-1zM28 32h1v1h-1zM31 32h1v1h-1z"/></svg></div>
+    </div>
+    <div class="face back">
+      <span class="hole"></span>
+      <strong>Vinayak Varshney</strong><span>AI, ML, vision and web developer</span>
+      <ul>
+        <li><small>Email</small><a href="mailto:vinayakvarshney06@gmail.com">vinayakvarshney06@gmail.com</a></li>
+        <li><small>GitHub</small><a href="https://github.com/VinayakV06V" target="_blank" rel="noopener">VinayakV06V</a></li>
+        <li><small>LinkedIn</small><a href="https://www.linkedin.com/in/vinayak-varshney-69b75b378/" target="_blank" rel="noopener">vinayak-varshney</a></li>
+        <li><small>LeetCode</small><a href="https://leetcode.com/u/Vinayak_Varshney/" target="_blank" rel="noopener">Vinayak_Varshney</a></li>
+      </ul>
+      <div class="scan"><svg class="qr" viewBox="0 0 33 33" role="img" aria-label="QR code for Vinayak on LinkedIn" shape-rendering="crispEdges"><path d="M0 0h1v1h-1zM1 0h1v1h-1zM2 0h1v1h-1zM3 0h1v1h-1zM4 0h1v1h-1zM5 0h1v1h-1zM6 0h1v1h-1zM10 0h1v1h-1zM12 0h1v1h-1zM14 0h1v1h-1zM15 0h1v1h-1zM18 0h1v1h-1zM19 0h1v1h-1zM21 0h1v1h-1zM22 0h1v1h-1zM23 0h1v1h-1zM26 0h1v1h-1zM27 0h1v1h-1zM28 0h1v1h-1zM29 0h1v1h-1zM30 0h1v1h-1zM31 0h1v1h-1zM32 0h1v1h-1zM0 1h1v1h-1zM6 1h1v1h-1zM10 1h1v1h-1zM11 1h1v1h-1zM15 1h1v1h-1zM16 1h1v1h-1zM18 1h1v1h-1zM21 1h1v1h-1zM23 1h1v1h-1zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM6 2h1v1h-1zM10 2h1v1h-1zM11 2h1v1h-1zM14 2h1v1h-1zM15 2h1v1h-1zM17 2h1v1h-1zM19 2h1v1h-1zM20 2h1v1h-1zM23 2h1v1h-1zM26 2h1v1h-1zM28 2h1v1h-1zM29 2h1v1h-1zM30 2h1v1h-1zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h1v1h-1zM3 3h1v1h-1zM4 3h1v1h-1zM6 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM13 3h1v1h-1zM15 3h1v1h-1zM20 3h1v1h-1zM26 3h1v1h-1zM28 3h1v1h-1zM29 3h1v1h-1zM30 3h1v1h-1zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h1v1h-1zM3 4h1v1h-1zM4 4h1v1h-1zM6 4h1v1h-1zM12 4h1v1h-1zM16 4h1v1h-1zM20 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM23 4h1v1h-1zM24 4h1v1h-1zM26 4h1v1h-1zM28 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM9 5h1v1h-1zM11 5h1v1h-1zM12 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM17 5h1v1h-1zM19 5h1v1h-1zM21 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h1v1h-1zM1 6h1v1h-1zM2 6h1v1h-1zM3 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM29 6h1v1h-1zM30 6h1v1h-1zM31 6h1v1h-1zM32 6h1v1h-1zM9 7h1v1h-1zM14 7h1v1h-1zM17 7h1v1h-1zM18 7h1v1h-1zM19 7h1v1h-1zM21 7h1v1h-1zM23 7h1v1h-1zM0 8h1v1h-1zM3 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM11 8h1v1h-1zM12 8h1v1h-1zM13 8h1v1h-1zM14 8h1v1h-1zM15 8h1v1h-1zM21 8h1v1h-1zM24 8h1v1h-1zM25 8h1v1h-1zM27 8h1v1h-1zM1 9h1v1h-1zM2 9h1v1h-1zM5 9h1v1h-1zM7 9h1v1h-1zM8 9h1v1h-1zM9 9h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM16 9h1v1h-1zM21 9h1v1h-1zM24 9h1v1h-1zM25 9h1v1h-1zM26 9h1v1h-1zM27 9h1v1h-1zM31 9h1v1h-1zM32 9h1v1h-1zM1 10h1v1h-1zM4 10h1v1h-1zM5 10h1v1h-1zM6 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM16 10h1v1h-1zM18 10h1v1h-1zM19 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM22 10h1v1h-1zM24 10h1v1h-1zM25 10h1v1h-1zM26 10h1v1h-1zM27 10h1v1h-1zM28 10h1v1h-1zM30 10h1v1h-1zM32 10h1v1h-1zM0 11h1v1h-1zM2 11h1v1h-1zM4 11h1v1h-1zM9 11h1v1h-1zM11 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM21 11h1v1h-1zM23 11h1v1h-1zM24 11h1v1h-1zM25 11h1v1h-1zM28 11h1v1h-1zM29 11h1v1h-1zM32 11h1v1h-1zM0 12h1v1h-1zM3 12h1v1h-1zM5 12h1v1h-1zM6 12h1v1h-1zM8 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM15 12h1v1h-1zM17 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM21 12h1v1h-1zM22 12h1v1h-1zM23 12h1v1h-1zM25 12h1v1h-1zM26 12h1v1h-1zM27 12h1v1h-1zM29 12h1v1h-1zM2 13h1v1h-1zM3 13h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM8 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM16 13h1v1h-1zM19 13h1v1h-1zM24 13h1v1h-1zM25 13h1v1h-1zM26 13h1v1h-1zM28 13h1v1h-1zM29 13h1v1h-1zM31 13h1v1h-1zM32 13h1v1h-1zM3 14h1v1h-1zM5 14h1v1h-1zM6 14h1v1h-1zM8 14h1v1h-1zM10 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM27 14h1v1h-1zM28 14h1v1h-1zM30 14h1v1h-1zM31 14h1v1h-1zM0 15h1v1h-1zM1 15h1v1h-1zM3 15h1v1h-1zM4 15h1v1h-1zM5 15h1v1h-1zM8 15h1v1h-1zM9 15h1v1h-1zM10 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM17 15h1v1h-1zM18 15h1v1h-1zM21 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM26 15h1v1h-1zM27 15h1v1h-1zM31 15h1v1h-1zM1 16h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM8 16h1v1h-1zM9 16h1v1h-1zM10 16h1v1h-1zM11 16h1v1h-1zM13 16h1v1h-1zM17 16h1v1h-1zM19 16h1v1h-1zM20 16h1v1h-1zM21 16h1v1h-1zM22 16h1v1h-1zM24 16h1v1h-1zM26 16h1v1h-1zM28 16h1v1h-1zM31 16h1v1h-1zM1 17h1v1h-1zM2 17h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM8 17h1v1h-1zM9 17h1v1h-1zM11 17h1v1h-1zM12 17h1v1h-1zM17 17h1v1h-1zM23 17h1v1h-1zM27 17h1v1h-1zM29 17h1v1h-1zM0 18h1v1h-1zM1 18h1v1h-1zM3 18h1v1h-1zM5 18h1v1h-1zM6 18h1v1h-1zM7 18h1v1h-1zM8 18h1v1h-1zM9 18h1v1h-1zM11 18h1v1h-1zM13 18h1v1h-1zM14 18h1v1h-1zM16 18h1v1h-1zM17 18h1v1h-1zM22 18h1v1h-1zM26 18h1v1h-1zM30 18h1v1h-1zM31 18h1v1h-1zM32 18h1v1h-1zM0 19h1v1h-1zM2 19h1v1h-1zM7 19h1v1h-1zM11 19h1v1h-1zM14 19h1v1h-1zM17 19h1v1h-1zM18 19h1v1h-1zM21 19h1v1h-1zM24 19h1v1h-1zM25 19h1v1h-1zM26 19h1v1h-1zM27 19h1v1h-1zM31 19h1v1h-1zM4 20h1v1h-1zM5 20h1v1h-1zM6 20h1v1h-1zM7 20h1v1h-1zM8 20h1v1h-1zM9 20h1v1h-1zM10 20h1v1h-1zM12 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM16 20h1v1h-1zM17 20h1v1h-1zM18 20h1v1h-1zM19 20h1v1h-1zM21 20h1v1h-1zM23 20h1v1h-1zM24 20h1v1h-1zM25 20h1v1h-1zM2 21h1v1h-1zM7 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM13 21h1v1h-1zM14 21h1v1h-1zM15 21h1v1h-1zM16 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM26 21h1v1h-1zM29 21h1v1h-1zM30 21h1v1h-1zM31 21h1v1h-1zM32 21h1v1h-1zM0 22h1v1h-1zM1 22h1v1h-1zM2 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM12 22h1v1h-1zM13 22h1v1h-1zM15 22h1v1h-1zM19 22h1v1h-1zM21 22h1v1h-1zM24 22h1v1h-1zM26 22h1v1h-1zM28 22h1v1h-1zM29 22h1v1h-1zM32 22h1v1h-1zM1 23h1v1h-1zM2 23h1v1h-1zM7 23h1v1h-1zM9 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM21 23h1v1h-1zM22 23h1v1h-1zM23 23h1v1h-1zM24 23h1v1h-1zM0 24h1v1h-1zM3 24h1v1h-1zM4 24h1v1h-1zM5 24h1v1h-1zM6 24h1v1h-1zM8 24h1v1h-1zM11 24h1v1h-1zM12 24h1v1h-1zM14 24h1v1h-1zM15 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM18 24h1v1h-1zM20 24h1v1h-1zM21 24h1v1h-1zM23 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM31 24h1v1h-1zM32 24h1v1h-1zM8 25h1v1h-1zM11 25h1v1h-1zM19 25h1v1h-1zM20 25h1v1h-1zM21 25h1v1h-1zM22 25h1v1h-1zM24 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM32 25h1v1h-1zM0 26h1v1h-1zM1 26h1v1h-1zM2 26h1v1h-1zM3 26h1v1h-1zM4 26h1v1h-1zM5 26h1v1h-1zM6 26h1v1h-1zM9 26h1v1h-1zM10 26h1v1h-1zM13 26h1v1h-1zM14 26h1v1h-1zM21 26h1v1h-1zM22 26h1v1h-1zM24 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM29 26h1v1h-1zM30 26h1v1h-1zM31 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM15 27h1v1h-1zM19 27h1v1h-1zM20 27h1v1h-1zM21 27h1v1h-1zM24 27h1v1h-1zM28 27h1v1h-1zM31 27h1v1h-1zM32 27h1v1h-1zM0 28h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM6 28h1v1h-1zM11 28h1v1h-1zM12 28h1v1h-1zM13 28h1v1h-1zM14 28h1v1h-1zM15 28h1v1h-1zM16 28h1v1h-1zM19 28h1v1h-1zM21 28h1v1h-1zM24 28h1v1h-1zM25 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM29 28h1v1h-1zM0 29h1v1h-1zM2 29h1v1h-1zM3 29h1v1h-1zM4 29h1v1h-1zM6 29h1v1h-1zM8 29h1v1h-1zM9 29h1v1h-1zM10 29h1v1h-1zM13 29h1v1h-1zM15 29h1v1h-1zM17 29h1v1h-1zM20 29h1v1h-1zM21 29h1v1h-1zM22 29h1v1h-1zM23 29h1v1h-1zM24 29h1v1h-1zM26 29h1v1h-1zM28 29h1v1h-1zM29 29h1v1h-1zM30 29h1v1h-1zM0 30h1v1h-1zM2 30h1v1h-1zM3 30h1v1h-1zM4 30h1v1h-1zM6 30h1v1h-1zM9 30h1v1h-1zM10 30h1v1h-1zM11 30h1v1h-1zM12 30h1v1h-1zM17 30h1v1h-1zM23 30h1v1h-1zM24 30h1v1h-1zM25 30h1v1h-1zM28 30h1v1h-1zM29 30h1v1h-1zM30 30h1v1h-1zM32 30h1v1h-1zM0 31h1v1h-1zM6 31h1v1h-1zM9 31h1v1h-1zM10 31h1v1h-1zM13 31h1v1h-1zM15 31h1v1h-1zM16 31h1v1h-1zM17 31h1v1h-1zM18 31h1v1h-1zM19 31h1v1h-1zM20 31h1v1h-1zM21 31h1v1h-1zM23 31h1v1h-1zM24 31h1v1h-1zM26 31h1v1h-1zM0 32h1v1h-1zM1 32h1v1h-1zM2 32h1v1h-1zM3 32h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM8 32h1v1h-1zM11 32h1v1h-1zM14 32h1v1h-1zM16 32h1v1h-1zM21 32h1v1h-1zM24 32h1v1h-1zM28 32h1v1h-1zM31 32h1v1h-1z"/></svg><em>Scan to connect on LinkedIn</em></div>
+    </div>
+  </div>
+</div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><g id="twig" fill="#3b3a4a" stroke="#3b3a4a"><path fill="none" stroke-width="7" d="M620 60Q470 90 380 170T170 300M440 122Q400 60 330 40M350 196Q340 280 270 350"/><g stroke="none"><path id="lf" d="M330 40q-60-34-100 6 54 34 100-6z"/><path d="M382 76q-10-60-66-72 4 58 66 72zM300 226q-70-40-116 0 60 40 116 0zM270 350q-66 0-82 50 60 8 82-50zM318 288q40 50 90 26-30-52-90-26zM170 300q-62-4-86 44 60 14 86-44zM232 268q-14 62 34 88 22-56-34-88zM480 100q-6 66 54 82 12-60-54-82zM420 142q-60-10-84 34 54 18 84-34z"/></g></g></defs></svg>
+<div id="cur" aria-hidden="true"><i></i></div>
+<script src="script.js"></script>
+</body>
+</html>
