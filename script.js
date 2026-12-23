@@ -2,9 +2,9 @@
 const $ = s => document.querySelector(s);
 const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-// AgentZero baseline, from its README
-const scores = [['concert_singer',6],['orchestra',6],['pets_1',5],['flight_2',5],['car_1',4],['employees',4],['wta_1',4],['dog_kennels',3],['transcripts',3],['world_1',2]];
-$('#bars').innerHTML = scores.map(([n,v]) => `<div><span>${n}</span><span><i style="width:${v/6*100}%"></i></span><span>${v}</span></div>`).join('');
+// AgentZero learning curve, from docs/results/learning-curve.json in its repo: [questions remembered, correct of 60]
+const scores = [[0,44],[35,45],[70,45],[105,46],[140,46]];
+$('#bars').innerHTML = scores.map(([n,v]) => `<div><span>${n} remembered</span><span><i style="width:${v/60*100}%"></i></span><span>${v}</span></div>`).join('');
 
 // Hotel windows
 const lit = [1,0,1,1, 1,1,0,1, 0,1,1,0];

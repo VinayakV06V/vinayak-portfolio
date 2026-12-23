@@ -43,7 +43,7 @@
       <div><dt>Education</dt><dd>Manipal University Jaipur</dd><dd class="sub">2025 to present, CGPA 9.39</dd></div>
       <div><dt>Focus</dt><dd>AI, machine learning, computer vision, web development</dd></div>
     </dl>
-    <p class="now">Right now I’m building <a href="https://github.com/VinayakV06V/AgentZero" target="_blank" rel="noopener">AgentZero</a>, a text-to-SQL agent designed to learn from its own mistakes. <em>Next up: turning its failed queries into lessons it can reuse.</em></p>
+    <p class="now">Right now I’m building <a href="https://github.com/VinayakV06V/AgentZero" target="_blank" rel="noopener">AgentZero</a>, a text-to-SQL agent that improves with practice. <em>Next up: a dashboard that shows what it has learned.</em></p>
   </div>
 </section>
 
@@ -55,10 +55,10 @@
 
     <article class="card cobalt">
       <div><h3>AgentZero</h3><small>Text-to-SQL agent</small>
-      <p class="line">An agent that keeps notes <em>on its own mistakes.</em></p>
-      <p>It writes SQL, grades itself against the right answer, and is being taught to turn each failure into a rule. Before any learning it scores 42 of 60 with a 7B model running locally.</p>
+      <p class="line">An agent that gets better <em>with practice.</em></p>
+      <p>It writes SQL, remembers the questions it has practised, and looks up similar ones before it answers. With a 7B model running locally, its score on 60 unseen questions rose from 44 to 46, with no fine-tuning.</p>
       <span class="tags">Python, SQLite, Ollama</span><a class="go" href="https://github.com/VinayakV06V/AgentZero" target="_blank" rel="noopener">View project</a></div>
-      <figure><div class="bars" id="bars"></div><figcaption>Correct answers out of 6, per test database</figcaption></figure>
+      <figure><div class="bars" id="bars"></div><figcaption>Correct answers out of 60, by number of practised questions remembered</figcaption></figure>
     </article>
 
     <article class="card stone">
@@ -116,7 +116,7 @@
   <ol>
     <li><h3>Measure <em>first</em></h3><p>AgentZero got a grader, a test set and a baseline score before it got any clever features.</p></li>
     <li><h3>Build <em>from scratch</em></h3><p>My detectors are custom networks, layer by layer, so I know what every output means.</p></li>
-    <li><h3>Study <em>the failures</em></h3><p>Of the 18 questions AgentZero missed, 16 returned wrong rows and 2 broke as SQL. That says what to fix.</p></li>
+    <li><h3>Study <em>the failures</em></h3><p>AgentZero’s rules written from its own mistakes scored 43 of 60, below its baseline of 44. Remembering worked examples reached 46, so I kept those.</p></li>
     <li><h3>Ship <em>the whole thing</em></h3><p>Interface, API, sign-in and storage. Taskly and Velvet &amp; Stone both run end to end.</p></li>
   </ol>
 </section>
