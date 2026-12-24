@@ -2,8 +2,8 @@
 const $ = s => document.querySelector(s);
 const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-// AgentZero learning curve, from docs/results/learning-curve.json in its repo: [questions remembered, correct of 60]
-const scores = [[0,44],[35,45],[70,45],[105,46],[140,46]];
+// AgentZero learning curve, fair re-run of 2026-12-24 (practice questions sharing SQL with a test question left out): [questions remembered, correct of 60]
+const scores = [[0,44],[33,44],[66,45],[99,43],[131,44]];
 $('#bars').innerHTML = scores.map(([n,v]) => `<div><span>${n} remembered</span><span><i style="width:${v/60*100}%"></i></span><span>${v}</span></div>`).join('');
 
 // Hotel windows
