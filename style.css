@@ -80,6 +80,7 @@ h2 em{color:var(--blue)}
 .stone{--c:#e4dccb}.mint{--c:#cfe6d7}.peach{--c:#f6cfb3}.wine{--c:linear-gradient(160deg,#6a1530,#3d0a1b);--k:#fff1ea;--b:#fff1ea;--t:#5a1128}.sky{--c:#cadcf5}.butter{--c:#f7dc94}
 .cobalt figure{padding:34px 34px 32px 24px;justify-content:center}
 .bars div{display:grid;grid-template-columns:8.6em 1fr 1.4em;gap:10px;align-items:center;font-size:14px;padding:6px 0}
+.card .bars p{font-size:14px;font-weight:600;margin:0;padding:14px 0 2px}
 .bars i{display:block;height:12px;border-radius:3px;background:#fff}
 .bars span:nth-child(2){background:#ffffff2e;border-radius:3px}
 figcaption{font-size:14px;margin-top:16px;opacity:.85}

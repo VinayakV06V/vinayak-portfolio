@@ -43,7 +43,7 @@
       <div><dt>Education</dt><dd>Manipal University Jaipur</dd><dd class="sub">2025 to present, CGPA 9.39</dd></div>
       <div><dt>Focus</dt><dd>AI, machine learning, computer vision, web development</dd></div>
     </dl>
-    <p class="now">Right now I’m building <a href="https://github.com/VinayakV06V/AgentZero" target="_blank" rel="noopener">AgentZero</a>, an agent that turns plain-English questions into SQL. <em>Next up: a dashboard that shows what it remembers.</em></p>
+    <p class="now">Right now I’m building <a href="https://github.com/VinayakV06V/AgentZero" target="_blank" rel="noopener">AgentZero</a>, an agent that turns plain-English questions into SQL. <em>Next up: making its memory help, then a dashboard.</em></p>
   </div>
 </section>
 
@@ -56,9 +56,9 @@
     <article class="card cobalt">
       <div><h3>AgentZero</h3><small>Text-to-SQL agent</small>
       <p class="line">Ask in plain English, <em>get SQL back.</em></p>
-      <p>It writes SQL, remembers the questions it has practised, and looks up similar ones before it answers. With a 7B model running locally, it gets 44 of 60 unseen questions right. In a fair test, memory has not raised that score yet.</p>
-      <span class="tags">Python, SQLite, Ollama</span><span class="two"><a class="go" href="https://github.com/VinayakV06V/AgentZero" target="_blank" rel="noopener">View project</a><a class="txt" href="https://www.agensi.io/skills/agentzero-ask-your-sqlite-database" target="_blank" rel="noopener">Get it on Agensi</a></span></div>
-      <figure><div class="bars" id="bars"></div><figcaption>Correct answers out of 60, by number of practised questions remembered</figcaption></figure>
+      <p>Its best score is 47 of 60 unseen questions, with Gemini 3.5 Flash-Lite. The free local model, Qwen 7B, gets 44. It can also remember questions it has practised, but in a fair test with Qwen, memory has not raised the score yet.</p>
+      <span class="tags">Python, SQLite, Ollama, Gemini</span><span class="two"><a class="go" href="https://github.com/VinayakV06V/AgentZero" target="_blank" rel="noopener">View project</a><a class="txt" href="https://www.agensi.io/skills/agentzero-ask-your-sqlite-database" target="_blank" rel="noopener">Get it on Agensi</a></span></div>
+      <figure><div class="bars" id="bars"></div><figcaption>Correct answers out of 60, without memory. Gemini also got answer rules and sample rows from each table.</figcaption></figure>
     </article>
 
     <article class="card stone">

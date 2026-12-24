@@ -2,9 +2,9 @@
 const $ = s => document.querySelector(s);
 const still = matchMedia('(prefers-reduced-motion:reduce)').matches;
 
-// AgentZero learning curve, fair re-run of 2026-12-24 (practice questions sharing SQL with a test question left out): [questions remembered, correct of 60]
-const scores = [[0,44],[33,44],[66,45],[99,43],[131,44]];
-$('#bars').innerHTML = scores.map(([n,v]) => `<div><span>${n} remembered</span><span><i style="width:${v/60*100}%"></i></span><span>${v}</span></div>`).join('');
+// AgentZero test scores of 2026-12-24, from the Results table in its README: [how answers are marked, [model, correct of 60]...]
+const scores = [['Strict score', ['Qwen 7B, local',44], ['Gemini Flash-Lite',47]], ['Column order ignored', ['Qwen 7B, local',47], ['Gemini Flash-Lite',51]]];
+$('#bars').innerHTML = scores.map(([rule,...rows]) => `<p>${rule}</p>` + rows.map(([n,v]) => `<div><span>${n}</span><span><i style="width:${v/60*100}%"></i></span><span>${v}</span></div>`).join('')).join('');
 
 // Hotel windows
 const lit = [1,0,1,1, 1,1,0,1, 0,1,1,0];
